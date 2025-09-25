@@ -1,0 +1,8 @@
+version: "2"
+
+agents:
+  root:
+    model: openai/gpt-5
+    instruction: Answer any and all user questions
+    toolsets:
+      - type: filesystem
